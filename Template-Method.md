@@ -1,0 +1,2 @@
+O Template Method é uma boa solução quando há diferentes algoritmos que possuem estruturas parecidas. Ele define em um nível mais macro a estrutura do algoritmo, deixando "buracos" que serão implementados de maneira diferente por cada uma das implementações específicas.
+Desta forma, o código é reutilizado ao invés de ser repetido, facilitando possíveis evoluções, tanto do algoritmo em sua estrutura macro, quanto dos detalhes do algoritmo, já que cada classe tem sua responsabilidade bem separada.
