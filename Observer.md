@@ -1,0 +1,1 @@
+O padrão Observer deve ser usado quando o acoplamento da classe aumenta ou quando há diversas ações diferentes a serem executadas após um determinado processo. Permite que estas ações sejam executadas de forma transparente à classe principal, reduzindo o acoplamento entre essas ações, facilitando a manutenção e evolução do código.
