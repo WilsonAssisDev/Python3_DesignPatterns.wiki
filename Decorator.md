@@ -1,0 +1,1 @@
+O Decorator deve ser usado quando determinados comportamentos podem ser formados pelos de outras classes, em uma mesma hierarquia. O padrão introduz a flexibilidade na composição desses comportamentos, bastando escolher, no momento da instanciação, quais instancias serão utilizadas.
