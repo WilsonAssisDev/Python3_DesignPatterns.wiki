@@ -1,0 +1,1 @@
+Facilita a criação de uma fila de comandos. É usando quando os comandos, que pertencem a objetos, devem ser separados e posteriormente executados, através de filas de trabalho.
