@@ -1,0 +1,1 @@
+O Memento é um padrão de projeto que possibilita salvar estados de um objeto e restaurá-los, caso necessário.
